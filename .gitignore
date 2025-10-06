@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+
+.venv/
+.env/
+
+note_taker.egg-info/
+.pytest_cache/
+*.coverage
+htmlcov/
